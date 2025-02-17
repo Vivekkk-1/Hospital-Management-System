@@ -2,9 +2,9 @@
 
 ## Description
 
-Swasthya is an advanced and comprehensive healthcare management system meticulously designed to enhance the efficiency of patient care and healthcare administration. Built using PHP, this robust application incorporates a wide range of features to meet the needs of modern healthcare facilities. Key functionalities include seamless patient registration, efficient doctor management, and streamlined appointment scheduling, ensuring smooth coordination between patients and healthcare providers. 
+Swasthya is an advanced and comprehensive healthcare management system meticulously designed to enhance the efficiency of patient care and healthcare administration. Built using PHP, this robust application incorporates a wide range of features to meet the needs of modern healthcare facilities. Key functionalities include seamless patient registration, efficient doctor management, and streamlined appointment scheduling, ensuring smooth coordination between patients and healthcare providers.
 
-A standout feature of Swasthya is its integration of AI-powered X-ray image analysis, offering quick and accurate diagnostic support to healthcare professionals. This feature not only improves diagnostic accuracy but also expedites the treatment process. The system emphasizes secure data handling to protect sensitive patient information, adhering to modern security protocols. 
+A standout feature of Swasthya is its integration of AI-powered X-ray image analysis, offering quick and accurate diagnostic support to healthcare professionals. This feature not only improves diagnostic accuracy but also expedites the treatment process. The system emphasizes secure data handling to protect sensitive patient information, adhering to modern security protocols.
 
 For local development and testing, Swasthya leverages XAMPP, providing a reliable environment for developers to implement and refine its functionalities. With its user-friendly interface and cutting-edge capabilities, Swasthya is an indispensable tool for transforming the landscape of healthcare management.
 
@@ -20,7 +20,7 @@ Ensure you have the following installed:
 
 ### Home Page
 
-You can view the home page [here](home.html). 
+You can view the home page [here](home.html).
 
 ### Patient Dashboard
 
@@ -41,3 +41,14 @@ You can view the home page [here](home.html).
 ### Doctor Dashboard
 
 ![Doctor Dashboard](doctor/doctor_dashboard.png)
+
+## Author
+
+This project was developed by **Vivek**.  
+For any questions or contributions, feel free to reach out.
+
+Follow me on Instagram: [@vivekkkkk_2.o](https://www.instagram.com/vivekkkkk_2.o/)
+
+## License
+
+This project is licensed under the MIT License.
