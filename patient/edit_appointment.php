@@ -2,6 +2,12 @@
 session_start();
 require_once '../config.php';
 
+if (!isset($_SESSION['user_id']) || $_SESSION['role'] !== 'patient') {
+    http_response_code(403);
+    echo json_encode(['error' => 'Unauthorized']);
+    exit;
+}
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['id'])) {
     $appointmentId = intval($_POST['id']);
     $date = $_POST['date'];
@@ -10,8 +16,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['id'])) {
     $note = $_POST['note'];
 
     // Update appointment
-    $stmt = $conn->prepare("UPDATE appointments SET date = ?, time = ?, doctor_id = ?, note = ? WHERE id = ?");
-    $stmt->bind_param("ssisi", $date, $time, $doctorId, $note, $appointmentId);
+    $stmt = $conn->prepare("UPDATE appointments SET date = ?, time = ?, doctor_id = ?, note = ? WHERE id = ? AND patient_id = ?");
+    $stmt->bind_param("ssisii", $date, $time, $doctorId, $note, $appointmentId, $_SESSION['user_id']);
 
     if ($stmt->execute()) {
         http_response_code(200);
